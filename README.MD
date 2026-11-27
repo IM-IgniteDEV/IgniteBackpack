@@ -1,5 +1,7 @@
 # IgniteBackpacks
 
+More Paper and Folia plugins from Ignited Studios: https://ignitedstudios.dev/plugins
+
 IgniteBackpacks is a high-performance plugin that adds customizable backpacks to your server. It uses ProtocolLib to
 render backpacks as 3D models on players using armor stands, providing a seamless and immersive experience.
 
